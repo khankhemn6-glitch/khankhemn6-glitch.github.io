@@ -644,6 +644,19 @@ button:focus-visible {
   text-wrap: pretty;
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn-sm {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 0.8125rem;
+}
+
 /* Credentials Ledger (flat hairlines — no nested cards) */
 .ledger {
   display: grid;
@@ -1124,6 +1137,10 @@ button:focus-visible {
 
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card-featured {
+    grid-column: 1 / -1;
   }
 
   .tile-split {
