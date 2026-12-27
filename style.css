@@ -725,6 +725,81 @@ button:focus-visible {
   white-space: nowrap;
 }
 
+.credential-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--top-highlight);
+  transition: border-color var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+}
+
+.credential-card:hover {
+  border-color: var(--accent-border);
+  background-color: var(--surface-raised);
+}
+
+.credential-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.credential-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.credential-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+}
+
+.credential-title {
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.credential-issuer {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.credential-btn {
+  flex-shrink: 0;
+}
+
+.ledger-row-after-card {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: none;
+}
+
+@media (min-width: 640px) {
+  .credential-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 24px;
+  }
+}
+
 /* Contact Strip */
 .section-contact {
   border-bottom: none;
