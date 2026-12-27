@@ -784,6 +784,10 @@ button:focus-visible {
   flex-shrink: 0;
 }
 
+.credential-card + .credential-card {
+  margin-top: 16px;
+}
+
 .ledger-row-after-card {
   margin-top: 16px;
   padding-top: 16px;
